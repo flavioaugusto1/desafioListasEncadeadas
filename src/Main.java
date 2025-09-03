@@ -75,6 +75,11 @@ public class Main {
                     System.out.println(listaDeNinjas.get(ninjaPosicao - 1));
                     break;
                 case 5:
+                    if (listaDeNinjas.isEmpty()) {
+                        System.out.println("A lista de ninjas está vazia.");
+                        break;
+                    }
+
                     System.out.println("Informe o nome do ninja");
                     String nomeNinjaParaPesquisar = scanner.nextLine().toLowerCase();
 
@@ -89,6 +94,11 @@ public class Main {
                         }
                     }
                 case 6:
+                    if (listaDeNinjas.isEmpty()) {
+                        System.out.println("A lista de ninjas está vazia.");
+                        break;
+                    }
+
                     System.out.println("Informe a forma de ordenação desejada: ");
                     System.out.println("1- Nome \n" +
                             "2- Idade \n" +
