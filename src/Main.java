@@ -44,6 +44,11 @@ public class Main {
                     listaDeNinjas.addFirst(new Ninja(nome, idade, aldeia));
                     break;
                 case 2:
+                    if (listaDeNinjas.isEmpty()) {
+                        System.out.println("A lista de ninjas está vazia.");
+                        break;
+                    }
+
                     System.out.println("Removendo ninja..." + listaDeNinjas.getFirst().getName());
                     listaDeNinjas.removeFirst();
                     System.out.println("Ninja removido.");
